@@ -38,4 +38,4 @@ Este projeto foi desenvolvido durante meus estudos de JavaScript, com foco em en
 
 Marcelo Vitor
 - [GitHub](https://github.com/Marcelo2944927)
-- [LinkedIn](https://www.linkedin.com/in/marcelo-vitor-13al)
+- [LinkedIn]((https://www.linkedin.com/in/marcelo-vitor-13ab52372/))
